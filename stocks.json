@@ -1,1178 +1,1160 @@
 {
   "status": "success",
-  "updated_at": "2026-12-10 00:21:58",
+  "updated_at": "2026-12-11 02:53:39",
   "source": "Merolagani / NEPSE",
-  "total_stocks": 366,
+  "total_stocks": 362,
   "stocks": [
     {
       "symbol": "ACLBSL",
       "name": "Aarambha Chautari Laghubitta Bittiya Sanstha Limited",
-      "ltp": 720.0,
-      "change": -1.37
+      "ltp": 728.0,
+      "change": 1.11
     },
     {
       "symbol": "ADBL",
       "name": "Agriculture Development Bank Limited",
-      "ltp": 364.8,
+      "ltp": 364.7,
       "change": -0.03
-    },
-    {
-      "symbol": "ADBLD83",
-      "name": "10.35% Agricultural Bank Debenture 2083",
-      "ltp": 1037.0,
-      "change": -1.93
     },
     {
       "symbol": "AHL",
       "name": "Asian Hydropower Limited",
-      "ltp": 392.4,
-      "change": 0.08
+      "ltp": 396.0,
+      "change": 0.92
     },
     {
       "symbol": "AHPC",
       "name": "Arun Valley Hydropower Development Co. Ltd.",
-      "ltp": 249.9,
-      "change": -0.04
+      "ltp": 249.5,
+      "change": -0.16
     },
     {
       "symbol": "AKJCL",
       "name": "Ankhu Khola Jalvidhyut Company Ltd",
-      "ltp": 314.0,
-      "change": -0.85
+      "ltp": 313.9,
+      "change": -0.03
     },
     {
       "symbol": "AKPL",
       "name": "Arun Kabeli Power Ltd.",
-      "ltp": 246.6,
-      "change": -0.4
+      "ltp": 248.0,
+      "change": 0.57
     },
     {
       "symbol": "ALBSL",
       "name": "Asha Laghubitta Bittiya Sanstha Limited",
-      "ltp": 1058.9,
-      "change": -1.22
+      "ltp": 1057.0,
+      "change": -0.18
     },
     {
       "symbol": "ALICL",
       "name": "Asian Life Insurance Co. Limited",
-      "ltp": 418.0,
+      "ltp": 417.0,
       "change": -0.24
     },
     {
       "symbol": "ANLB",
       "name": "Aatmanirbhar Laghubitta Bittiya Sanstha Limited",
-      "ltp": 4415.0,
-      "change": 0.34
+      "ltp": 4495.0,
+      "change": 1.81
     },
     {
       "symbol": "APHL",
       "name": "Appolo Hydropower Limited",
-      "ltp": 516.0,
-      "change": -2.44
+      "ltp": 522.0,
+      "change": 1.16
     },
     {
       "symbol": "API",
       "name": "Api Power Company Ltd.",
-      "ltp": 313.6,
-      "change": -0.19
+      "ltp": 314.9,
+      "change": 0.41
     },
     {
       "symbol": "AVYAN",
       "name": "Aviyan Laghubitta Bittiya Sanstha Limited",
-      "ltp": 960.0,
-      "change": -0.83
+      "ltp": 955.0,
+      "change": -0.52
     },
     {
       "symbol": "BANDIPUR",
       "name": "Bandipur Cablecar and Tourism Limited",
       "ltp": 459.0,
-      "change": -0.43
+      "change": 0.0
     },
     {
       "symbol": "BARUN",
       "name": "Barun Hydropower Co. Ltd.",
-      "ltp": 317.0,
-      "change": -0.35
+      "ltp": 319.0,
+      "change": 0.63
     },
     {
       "symbol": "BBC",
       "name": "Bishal Bazar Company Limited",
-      "ltp": 3713.0,
-      "change": 0.35
+      "ltp": 3705.0,
+      "change": -0.22
     },
     {
       "symbol": "BEDC",
       "name": "Bhugol Energy Development Company Limited",
-      "ltp": 292.0,
-      "change": -1.85
+      "ltp": 293.0,
+      "change": 0.34
     },
     {
       "symbol": "BENH",
       "name": "Beni Hydropower Project Ltd.",
-      "ltp": 698.0,
-      "change": -2.77
+      "ltp": 680.2,
+      "change": -2.55
     },
     {
       "symbol": "BFC",
       "name": "Best Finance Company Ltd.",
-      "ltp": 494.0,
-      "change": -0.4
+      "ltp": 489.8,
+      "change": -0.85
     },
     {
       "symbol": "BGWT",
       "name": "Bhagawati Hydropower Development Company Ltd.",
-      "ltp": 522.9,
-      "change": 1.34
+      "ltp": 524.0,
+      "change": 0.21
     },
     {
       "symbol": "BHCL",
       "name": "Bikash Hydropower Company Limited",
-      "ltp": 531.8,
-      "change": 1.03
+      "ltp": 543.0,
+      "change": 2.11
     },
     {
       "symbol": "BHDC",
       "name": "Bindyabasini Hydropower Development Company Limited",
-      "ltp": 430.0,
-      "change": 0.47
+      "ltp": 429.0,
+      "change": -0.23
     },
     {
       "symbol": "BHL",
       "name": "Balephi Hydropower Limited",
-      "ltp": 214.6,
-      "change": -0.65
+      "ltp": 215.2,
+      "change": 0.28
     },
     {
       "symbol": "BHPL",
       "name": "Barahi Hydropower Public Limited",
-      "ltp": 418.1,
-      "change": 0.75
+      "ltp": 415.9,
+      "change": -0.53
     },
     {
       "symbol": "BJHL",
       "name": "Bhujung Hydropower Limited",
-      "ltp": 474.0,
-      "change": -0.84
+      "ltp": 478.9,
+      "change": 1.03
     },
     {
       "symbol": "BNHC",
       "name": "Buddhabhumi Nepal Hydropower Company Limited",
-      "ltp": 255.0,
-      "change": 0.0
+      "ltp": 259.9,
+      "change": 1.92
     },
     {
       "symbol": "BNT",
       "name": "Bottlers Nepal (Terai",
-      "ltp": 12240.0,
-      "change": 2.0
-    },
-    {
-      "symbol": "BOKD86",
-      "name": "8.5% BOK Debenture 2086",
-      "ltp": 1112.1,
-      "change": -1.58
+      "ltp": 12200.0,
+      "change": -0.33
     },
     {
       "symbol": "BPCL",
       "name": "Butwal Power Company Limited",
-      "ltp": 665.9,
-      "change": -0.16
+      "ltp": 664.9,
+      "change": -0.15
     },
     {
       "symbol": "BUNGAL",
       "name": "Bungal Hydro Limited",
-      "ltp": 455.0,
-      "change": -0.66
+      "ltp": 454.0,
+      "change": -0.22
     },
     {
       "symbol": "C30MF",
       "name": "Citizens Super 30 Mutual Fund",
-      "ltp": 9.16,
-      "change": 0.55
+      "ltp": 9.4,
+      "change": 2.62
     },
     {
       "symbol": "CBBL",
       "name": "Chhimek Laghubitta Bittiya Sanstha Limited",
-      "ltp": 882.0,
-      "change": 0.11
-    },
-    {
-      "symbol": "CBLD88",
-      "name": "Civil Bank Debenture 2088",
-      "ltp": 1230.0,
-      "change": 0.24
+      "ltp": 880.0,
+      "change": -0.23
     },
     {
       "symbol": "CFCL",
       "name": "Central Finance Co. Ltd.",
-      "ltp": 583.9,
-      "change": 1.2
+      "ltp": 585.0,
+      "change": 0.19
     },
     {
       "symbol": "CGH",
       "name": "Chandragiri Hills Limited",
-      "ltp": 710.0,
-      "change": 1.41
+      "ltp": 699.1,
+      "change": -1.54
     },
     {
       "symbol": "CHCL",
       "name": "Chilime Hydropower Company Limited",
-      "ltp": 329.8,
-      "change": 0.24
+      "ltp": 329.7,
+      "change": -0.03
     },
     {
       "symbol": "CHDC",
       "name": "CEDB Holdings Limited",
-      "ltp": 2198.7,
-      "change": -0.19
+      "ltp": 2190.0,
+      "change": -0.4
     },
     {
       "symbol": "CHL",
       "name": "Chhyangdi Hydropower Ltd.",
-      "ltp": 247.5,
-      "change": 0.49
+      "ltp": 247.0,
+      "change": -0.2
     },
     {
       "symbol": "CIT",
       "name": "Citizen Investment Trust",
-      "ltp": 1706.0,
-      "change": 0.17
+      "ltp": 1704.0,
+      "change": -0.12
     },
     {
       "symbol": "CITY",
       "name": "City Hotel Limited",
-      "ltp": 314.0,
-      "change": 2.08
+      "ltp": 312.0,
+      "change": -0.64
     },
     {
       "symbol": "CIZBD86",
       "name": "10.25% Citizens Bank Debenture 2086",
-      "ltp": 1141.0,
-      "change": -1.38
+      "ltp": 1175.0,
+      "change": 2.98
     },
     {
       "symbol": "CKHL",
       "name": "Chirkhwa Hydropower Limited",
-      "ltp": 396.8,
-      "change": 0.38
+      "ltp": 397.0,
+      "change": 0.05
     },
     {
       "symbol": "CLI",
       "name": "Citizen Life Insurance Company Limited",
-      "ltp": 425.0,
-      "change": 0.24
+      "ltp": 423.0,
+      "change": -0.47
     },
     {
       "symbol": "CORBL",
       "name": "Corporate Development Bank Limited",
-      "ltp": 593.0,
-      "change": -2.0
+      "ltp": 595.0,
+      "change": 0.34
     },
     {
       "symbol": "CREST",
       "name": "Crest Micro Life Insurance Ltd.",
-      "ltp": 889.5,
-      "change": -1.6
+      "ltp": 890.0,
+      "change": 0.06
     },
     {
       "symbol": "CSY",
       "name": "Citizens Santulit Yojana",
-      "ltp": 8.7,
-      "change": 1.16
+      "ltp": 8.9,
+      "change": 2.3
     },
     {
       "symbol": "CYCL",
       "name": "CYC Nepal Laghubitta Bittiya Sanstha Limited",
-      "ltp": 1057.2,
-      "change": -2.92
+      "ltp": 1055.0,
+      "change": -0.21
     },
     {
       "symbol": "CZBIL",
       "name": "Citizen Bank International Limited",
-      "ltp": 225.9,
-      "change": 0.4
+      "ltp": 225.6,
+      "change": -0.13
     },
     {
       "symbol": "DDBL",
       "name": "Deprosc Laghubitta Bittiya Sanstha Limited",
-      "ltp": 852.0,
-      "change": -0.7
+      "ltp": 853.0,
+      "change": 0.12
     },
     {
       "symbol": "DHEL",
       "name": "Daramkhola Hydro Energy Limited",
-      "ltp": 453.8,
-      "change": -1.11
+      "ltp": 454.8,
+      "change": 0.22
     },
     {
       "symbol": "DHPL",
       "name": "Dibyashwori Hydropower Ltd.",
-      "ltp": 266.8,
-      "change": 0.68
+      "ltp": 269.7,
+      "change": 1.09
     },
     {
       "symbol": "DLBS",
       "name": "Dhaulagiri Laghubitta Bittiya Sanstha Limited",
-      "ltp": 975.0,
-      "change": 1.35
+      "ltp": 983.7,
+      "change": 0.89
     },
     {
       "symbol": "DOLTI",
       "name": "Dolti Power Company Limited",
-      "ltp": 324.0,
-      "change": 1.28
+      "ltp": 328.0,
+      "change": 1.23
     },
     {
       "symbol": "DORDI",
       "name": "Dordi Khola Jal Bidyut Company Limited",
-      "ltp": 269.5,
-      "change": -0.55
+      "ltp": 271.9,
+      "change": 0.89
     },
     {
       "symbol": "EBL",
       "name": "Everest Bank Limited",
-      "ltp": 716.4,
+      "ltp": 716.8,
       "change": 0.06
     },
     {
       "symbol": "EBLD85",
       "name": "10.50% Everest Bank Limited Debenture 2085",
-      "ltp": 1121.0,
-      "change": 1.91
+      "ltp": 1120.0,
+      "change": -0.09
+    },
+    {
+      "symbol": "EBLD86",
+      "name": "8.5% of Everest Bank Limited Debenture 2086",
+      "ltp": 1104.0,
+      "change": 0.36
     },
     {
       "symbol": "EBLD91",
       "name": "Everest Bank Limited Rinpatra 2091",
-      "ltp": 1213.0,
-      "change": 1.08
-    },
-    {
-      "symbol": "EBLEB89",
-      "name": "Everest Bank Limited Energy  Bond, 2089",
-      "ltp": 1192.9,
-      "change": 3.73
+      "ltp": 1177.0,
+      "change": -2.97
     },
     {
       "symbol": "ECL",
       "name": "Everest Colour Limited",
-      "ltp": 928.0,
-      "change": 1.61
+      "ltp": 972.5,
+      "change": 4.8
     },
     {
       "symbol": "EDBL",
       "name": "Excel Development Bank Ltd.",
-      "ltp": 557.0,
-      "change": 0.71
+      "ltp": 559.9,
+      "change": 0.52
     },
     {
       "symbol": "EHPL",
       "name": "Eastern Hydropower Limited",
-      "ltp": 319.8,
-      "change": 0.25
+      "ltp": 318.0,
+      "change": -0.56
     },
     {
       "symbol": "ENL",
       "name": "Emerging Nepal Limited",
-      "ltp": 483.9,
-      "change": 0.44
+      "ltp": 485.9,
+      "change": 0.41
     },
     {
       "symbol": "FMDBL",
       "name": "First Micro Finance Laghubitta Bittiya Sanstha Limited",
-      "ltp": 650.0,
-      "change": -0.93
+      "ltp": 649.0,
+      "change": -0.15
     },
     {
       "symbol": "FOWAD",
       "name": "Forward Microfinance Laghubitta Bittiya Sanstha Ltd.",
-      "ltp": 770.0,
-      "change": -1.16
+      "ltp": 765.0,
+      "change": -0.65
+    },
+    {
+      "symbol": "GBBD85",
+      "name": "Garima Debenture, 2085",
+      "ltp": 1095.0,
+      "change": -0.45
     },
     {
       "symbol": "GBBL",
       "name": "Garima Bikas Bank Limited",
-      "ltp": 412.0,
-      "change": -0.27
+      "ltp": 414.0,
+      "change": 0.49
+    },
+    {
+      "symbol": "GBILD84/85",
+      "name": "Global IME Bank Debenture 2084/85",
+      "ltp": 1109.0,
+      "change": -0.09
     },
     {
       "symbol": "GBILD86/87",
       "name": "8.5% Global IME Bank Limited Debenture 2086/87",
-      "ltp": 1130.0,
-      "change": 0.71
+      "ltp": 1125.1,
+      "change": -0.43
     },
     {
       "symbol": "GBIME",
       "name": "Global IME Bank Limited",
-      "ltp": 283.7,
-      "change": 0.21
+      "ltp": 282.4,
+      "change": -0.46
     },
     {
       "symbol": "GBIMESY2",
       "name": "Global IME Samunnat Yojana - II",
-      "ltp": 9.4,
-      "change": 0.0
+      "ltp": 9.5,
+      "change": 1.06
     },
     {
       "symbol": "GBLBS",
       "name": "Grameen Bikas Laghubitta Bittiya Sanstha Ltd.",
-      "ltp": 617.8,
-      "change": 0.95
+      "ltp": 619.9,
+      "change": 0.34
     },
     {
       "symbol": "GCIL",
       "name": "Ghorahi Cement Industry Limited",
-      "ltp": 334.5,
-      "change": 0.9
+      "ltp": 334.0,
+      "change": -0.15
     },
     {
       "symbol": "GFCL",
       "name": "Goodwill Finance Co. Ltd.",
-      "ltp": 559.8,
-      "change": 2.15
+      "ltp": 555.0,
+      "change": -0.86
     },
     {
       "symbol": "GHL",
       "name": "Ghalemdi Hydro Limited",
-      "ltp": 315.0,
-      "change": -1.25
+      "ltp": 314.0,
+      "change": -0.32
     },
     {
       "symbol": "GIBF1",
       "name": "Global IME Balanced Fund-1",
-      "ltp": 10.5,
-      "change": 1.94
+      "ltp": 10.6,
+      "change": 0.95
     },
     {
       "symbol": "GILB",
       "name": "Global IME Laghubitta Bittiya Sanstha Ltd.",
-      "ltp": 1000.5,
-      "change": -0.94
+      "ltp": 1002.0,
+      "change": 0.15
     },
     {
       "symbol": "GLBSL",
       "name": "Gurans Laghubitta Bittiya Sanstha Limited",
-      "ltp": 1305.0,
-      "change": -2.97
+      "ltp": 1305.1,
+      "change": 0.01
     },
     {
       "symbol": "GLH",
       "name": "Greenlife Hydropower Limited",
-      "ltp": 253.5,
-      "change": -0.59
+      "ltp": 254.0,
+      "change": 0.2
     },
     {
       "symbol": "GMFBS",
       "name": "Ganapati Microfinance Bittiya Sanstha Ltd",
-      "ltp": 913.7,
-      "change": -0.14
+      "ltp": 889.9,
+      "change": -2.6
     },
     {
       "symbol": "GMFIL",
       "name": "Guheshowori Merchant Bank & Finance Co. Ltd.",
-      "ltp": 399.1,
-      "change": 2.33
+      "ltp": 397.7,
+      "change": -0.35
     },
     {
       "symbol": "GMLI",
       "name": "Guardian Micro-Life Insurance Limited",
-      "ltp": 778.1,
-      "change": -2.13
+      "ltp": 790.1,
+      "change": 1.54
     },
     {
       "symbol": "GRDBL",
       "name": "Green Development Bank Ltd.",
-      "ltp": 862.0,
-      "change": -0.12
+      "ltp": 855.0,
+      "change": -0.81
     },
     {
       "symbol": "GSY",
       "name": "Garima Samriddhi Yojana",
-      "ltp": 9.08,
-      "change": -0.66
+      "ltp": 9.11,
+      "change": 0.33
     },
     {
       "symbol": "GUFL",
       "name": "Gurkhas Finance Ltd.",
-      "ltp": 515.0,
-      "change": 3.43
+      "ltp": 515.9,
+      "change": 0.17
     },
     {
       "symbol": "GVL",
       "name": "Green Ventures Limited",
-      "ltp": 550.0,
-      "change": 0.36
-    },
-    {
-      "symbol": "GWFD83",
-      "name": "12% Goodwill finance Debenture 2083",
-      "ltp": 1052.0,
-      "change": -1.68
+      "ltp": 548.1,
+      "change": -0.35
     },
     {
       "symbol": "H8020",
       "name": "Himalayan 80-20",
-      "ltp": 11.6,
-      "change": 0.0
+      "ltp": 11.45,
+      "change": -1.29
     },
     {
       "symbol": "HATHY",
       "name": "Hathway Investment Nepal Limited",
-      "ltp": 407.4,
-      "change": -0.15
+      "ltp": 413.0,
+      "change": 1.37
     },
     {
       "symbol": "HBL",
       "name": "Himalayan Bank Limited",
-      "ltp": 205.1,
-      "change": -0.34
+      "ltp": 207.6,
+      "change": 1.22
     },
     {
-      "symbol": "HBLD86",
-      "name": "Himalayan Bank Limited Bond, 2086",
-      "ltp": 1152.0,
-      "change": 0.79
+      "symbol": "HBLPO",
+      "name": "Himalayan Bank Limited Promoter Share",
+      "ltp": 115.0,
+      "change": 1.77
     },
     {
       "symbol": "HDHPC",
       "name": "Himal Dolakha Hydropower Company Limited",
-      "ltp": 204.9,
-      "change": -0.29
+      "ltp": 205.5,
+      "change": 0.29
     },
     {
       "symbol": "HDL",
       "name": "Himalayan Distillery Limited",
-      "ltp": 1320.0,
-      "change": 0.23
+      "ltp": 1315.8,
+      "change": -0.32
     },
     {
       "symbol": "HEI",
       "name": "Himalayan Everest Insurance Limited",
-      "ltp": 411.8,
-      "change": 0.68
+      "ltp": 413.2,
+      "change": 0.34
+    },
+    {
+      "symbol": "HEIP",
+      "name": "Himalayan Everest Insurance Limited Promoter",
+      "ltp": 316.8,
+      "change": 2.52
     },
     {
       "symbol": "HFIN",
       "name": "Hotel Forest Inn Limited",
-      "ltp": 446.4,
-      "change": 0.31
+      "ltp": 452.1,
+      "change": 1.28
     },
     {
       "symbol": "HHL",
       "name": "Himalayan Hydropower Limited",
-      "ltp": 336.9,
-      "change": -0.62
+      "ltp": 336.0,
+      "change": -0.27
     },
     {
       "symbol": "HIDCL",
       "name": "Hydorelectricity Investment and Development Company Ltd",
-      "ltp": 241.8,
-      "change": -1.27
+      "ltp": 242.0,
+      "change": 0.08
     },
     {
       "symbol": "HIDCLP",
       "name": "Hydroelectricity Investment and Development Company Limited Promoter Share",
-      "ltp": 183.5,
-      "change": 0.11
+      "ltp": 183.6,
+      "change": 0.05
     },
     {
       "symbol": "HIMSTAR",
       "name": "Him Star Urja Company Limited",
-      "ltp": 575.9,
-      "change": -2.06
+      "ltp": 605.0,
+      "change": 5.05
     },
     {
       "symbol": "HLBSL",
       "name": "Himalayan Laghubitta Bittiya Sanstha Limited",
-      "ltp": 793.0,
-      "change": -1.11
+      "ltp": 777.0,
+      "change": -2.02
     },
     {
       "symbol": "HLI",
       "name": "Himalayan Life Insurance Limited",
-      "ltp": 289.1,
-      "change": 0.24
+      "ltp": 290.4,
+      "change": 0.45
     },
     {
       "symbol": "HLICF",
       "name": "HLI Large Cap Fund",
-      "ltp": 8.34,
-      "change": -0.71
+      "ltp": 8.45,
+      "change": 1.32
     },
     {
       "symbol": "HPPL",
       "name": "Himalayan Power Partner Ltd.",
-      "ltp": 415.6,
-      "change": -0.26
+      "ltp": 410.0,
+      "change": -1.35
     },
     {
       "symbol": "HRL",
       "name": "Himalayan Reinsurance Limited",
-      "ltp": 441.0,
-      "change": -0.56
+      "ltp": 439.1,
+      "change": -0.43
     },
     {
       "symbol": "HURJA",
       "name": "Himalaya Urja Bikas Company Limited",
-      "ltp": 277.4,
-      "change": 0.14
+      "ltp": 278.0,
+      "change": 0.22
     },
     {
       "symbol": "ICFC",
       "name": "ICFC Finance Limited",
-      "ltp": 618.1,
-      "change": 1.11
-    },
-    {
-      "symbol": "ICFCD83",
-      "name": "12% ICFC Finance Limited Debenture 2083",
-      "ltp": 1050.0,
-      "change": -0.19
+      "ltp": 616.0,
+      "change": -0.34
     },
     {
       "symbol": "ICFCD88",
       "name": "9% ICFC Finance Limited Debenture-2088",
       "ltp": 1190.1,
-      "change": 0.01
+      "change": 0.0
     },
     {
       "symbol": "ICFCD89",
       "name": "8% ICFC Finance Limited Debenture-2089",
-      "ltp": 1160.0,
-      "change": 0.87
+      "ltp": 1162.0,
+      "change": 0.17
     },
     {
       "symbol": "IGI",
       "name": "IGI Prudential Insurance Company Limited",
-      "ltp": 376.8,
-      "change": 1.84
+      "ltp": 377.8,
+      "change": 0.27
     },
     {
       "symbol": "IHL",
       "name": "Ingwa Hydropower Limited",
-      "ltp": 304.0,
-      "change": -0.33
+      "ltp": 301.0,
+      "change": -0.99
     },
     {
       "symbol": "ILBS",
       "name": "Infinity Laghubitta Bittiya Sanstha Limited",
-      "ltp": 880.0,
-      "change": -1.11
+      "ltp": 878.0,
+      "change": -0.23
     },
     {
       "symbol": "ILI",
       "name": "IME Life Insurance Company Limited",
       "ltp": 424.0,
-      "change": 0.24
+      "change": 0.0
     },
     {
       "symbol": "JBBL",
       "name": "Jyoti Bikas Bank Limited",
-      "ltp": 356.5,
-      "change": 0.88
+      "ltp": 357.0,
+      "change": 0.14
     },
     {
       "symbol": "JBLB",
       "name": "Jeevan Bikas Laghubitta Bittiya Sanstha Limited",
-      "ltp": 1212.0,
-      "change": -2.34
+      "ltp": 1218.0,
+      "change": 0.5
     },
     {
       "symbol": "JFL",
       "name": "Janaki Finance Ltd.",
-      "ltp": 267.0,
-      "change": 1.33
+      "ltp": 264.1,
+      "change": -1.09
     },
     {
       "symbol": "JHAPA",
       "name": "Jhapa Energy Limited",
-      "ltp": 771.0,
-      "change": 2.8
+      "ltp": 763.0,
+      "change": -1.04
     },
     {
       "symbol": "JOSHI",
       "name": "Joshi Hydropower Development Company Ltd",
-      "ltp": 248.0,
-      "change": -0.8
+      "ltp": 251.0,
+      "change": 1.21
     },
     {
       "symbol": "JSLBB",
       "name": "Janautthan Samudayic Laghubitta Bittiya Sanstha Limited",
-      "ltp": 782.0,
-      "change": -2.25
+      "ltp": 778.1,
+      "change": -0.5
     },
     {
       "symbol": "KAHL",
       "name": "Kalanga Hydro Limited",
-      "ltp": 396.0,
-      "change": -0.98
+      "ltp": 405.0,
+      "change": 2.27
     },
     {
       "symbol": "KBL",
       "name": "Kumari Bank Limited",
-      "ltp": 235.8,
-      "change": -0.04
+      "ltp": 235.5,
+      "change": -0.13
+    },
+    {
+      "symbol": "KBLD86",
+      "name": "10.25% Kumari Bank Debenture 2086",
+      "ltp": 1166.0,
+      "change": -1.93
     },
     {
       "symbol": "KBSH",
       "name": "Kutheli Bukhari Small Hydropower Limited",
-      "ltp": 786.0,
-      "change": -0.06
+      "ltp": 768.0,
+      "change": -2.29
     },
     {
       "symbol": "KDBY",
       "name": "Kumari Dhanabriddhi Yojana",
-      "ltp": 10.26,
-      "change": -0.68
+      "ltp": 10.27,
+      "change": 0.1
     },
     {
       "symbol": "KDL",
       "name": "Kalinchowk Darshan Limited",
-      "ltp": 447.0,
-      "change": -0.22
+      "ltp": 451.7,
+      "change": 1.05
     },
     {
       "symbol": "KEF",
       "name": "Kumari Equity Fund",
-      "ltp": 9.85,
-      "change": 0.31
+      "ltp": 9.63,
+      "change": -2.23
     },
     {
       "symbol": "KHPL",
       "name": "Kalinchock Hydropower Limited",
-      "ltp": 542.0,
-      "change": 0.0
+      "ltp": 538.0,
+      "change": -0.74
     },
     {
       "symbol": "KKHC",
       "name": "Khanikhola Hydropower Co. Ltd.",
-      "ltp": 250.0,
-      "change": -0.79
+      "ltp": 248.5,
+      "change": -0.6
     },
     {
       "symbol": "KMCDB",
       "name": "Kalika Laghubitta Bittiya Sanstha Limited",
-      "ltp": 760.0,
-      "change": 0.4
+      "ltp": 756.0,
+      "change": -0.53
     },
     {
       "symbol": "KPCL",
       "name": "Kalika power Company Ltd",
-      "ltp": 463.5,
-      "change": -0.32
+      "ltp": 463.2,
+      "change": -0.06
     },
     {
       "symbol": "KSBBL",
       "name": "Kamana Sewa Bikas Bank Limited",
       "ltp": 475.0,
-      "change": 0.42
+      "change": 0.0
     },
     {
       "symbol": "KSY",
       "name": "Kumari Sabal Yojana",
-      "ltp": 8.96,
-      "change": -0.55
+      "ltp": 9.05,
+      "change": 1.0
     },
     {
       "symbol": "LBBL",
       "name": "Lumbini Bikas Bank Ltd.",
-      "ltp": 530.0,
-      "change": -0.38
+      "ltp": 529.0,
+      "change": -0.19
     },
     {
       "symbol": "LBBLD89",
       "name": "11% L.B.B.L. Debenture 2089",
-      "ltp": 1295.0,
-      "change": -2.26
+      "ltp": 1300.0,
+      "change": 0.39
     },
     {
       "symbol": "LEC",
       "name": "Liberty Energy Company Limited",
-      "ltp": 223.0,
-      "change": -0.84
+      "ltp": 223.5,
+      "change": 0.22
     },
     {
       "symbol": "LICN",
       "name": "Life Insurance Co. Nepal",
-      "ltp": 783.7,
-      "change": 0.47
+      "ltp": 775.0,
+      "change": -1.11
     },
     {
       "symbol": "LLBS",
       "name": "Laxmi Laghubitta Bittiya Sanstha Ltd.",
-      "ltp": 797.0,
-      "change": -0.24
+      "ltp": 791.0,
+      "change": -0.75
     },
     {
       "symbol": "LSD92",
       "name": "7% Laxmi Sunrise Debenture 2092",
-      "ltp": 1152.0,
-      "change": -1.12
+      "ltp": 1178.0,
+      "change": 2.26
     },
     {
       "symbol": "LSH12",
       "name": "LS Horizon 12",
-      "ltp": 9.21,
-      "change": 0.88
+      "ltp": 9.3,
+      "change": 0.98
     },
     {
       "symbol": "LSL",
       "name": "Laxmi Sunrise Bank Limited",
-      "ltp": 278.0,
-      "change": 1.09
+      "ltp": 279.0,
+      "change": 0.36
     },
     {
       "symbol": "LUK",
       "name": "Laxmi unnati Kosh",
       "ltp": 9.7,
-      "change": -1.02
+      "change": 0.0
     },
     {
       "symbol": "LVF2",
       "name": "Laxmi Value Fund 2",
-      "ltp": 9.11,
-      "change": 0.11
+      "ltp": 9.08,
+      "change": -0.33
     },
     {
       "symbol": "MABEL",
       "name": "Mabilung Energy Limited",
-      "ltp": 448.0,
-      "change": 1.82
+      "ltp": 444.1,
+      "change": -0.87
     },
     {
       "symbol": "MAKAR",
       "name": "Makar Jitumaya Suri Hydropower Limited",
-      "ltp": 463.0,
+      "ltp": 464.0,
       "change": 0.22
     },
     {
       "symbol": "MANDU",
       "name": "Mandu Hydropower Ltd.",
-      "ltp": 857.9,
-      "change": 2.62
+      "ltp": 849.0,
+      "change": -1.04
     },
     {
       "symbol": "MATRI",
       "name": "Matribhumi Laghubitta Bittiya Sanstha Limited",
-      "ltp": 630.0,
-      "change": -1.56
+      "ltp": 635.0,
+      "change": 0.79
     },
     {
       "symbol": "MBJC",
       "name": "Madhya Bhotekoshi Jalavidyut Company Limited",
-      "ltp": 337.6,
-      "change": 0.15
+      "ltp": 334.7,
+      "change": -0.86
     },
     {
       "symbol": "MBL",
       "name": "Machhapuchchhre Bank Limited",
       "ltp": 281.0,
-      "change": 0.57
+      "change": 0.0
     },
     {
       "symbol": "MBLD87",
       "name": "8.50% Machhapuchchhre Debenture 2087",
-      "ltp": 1120.1,
-      "change": -0.88
+      "ltp": 1130.0,
+      "change": 0.88
     },
     {
       "symbol": "MBLEF",
       "name": "MBL Equity Fund",
-      "ltp": 9.6,
-      "change": 0.95
+      "ltp": 9.56,
+      "change": -0.42
     },
     {
       "symbol": "MCHL",
       "name": "Menchhiyam Hydropower Limited",
-      "ltp": 250.5,
-      "change": -0.99
+      "ltp": 251.0,
+      "change": 0.2
     },
     {
       "symbol": "MDB",
       "name": "Miteri Development Bank Limited",
-      "ltp": 523.9,
-      "change": 0.34
+      "ltp": 527.0,
+      "change": 0.59
     },
     {
       "symbol": "MEHL",
       "name": "Manakamana Engineering Hydropower Limited",
-      "ltp": 242.1,
-      "change": -0.74
+      "ltp": 243.0,
+      "change": 0.37
     },
     {
       "symbol": "MEL",
       "name": "Modi Energy Limited",
-      "ltp": 207.0,
-      "change": 0.93
+      "ltp": 206.5,
+      "change": -0.24
     },
     {
       "symbol": "MEN",
       "name": "Mountain Energy Nepal Limited",
-      "ltp": 576.0,
-      "change": 1.05
+      "ltp": 575.0,
+      "change": -0.17
     },
     {
       "symbol": "MEPDL",
       "name": "Mount Everest Power Development Limited",
-      "ltp": 560.0,
-      "change": -1.32
+      "ltp": 569.0,
+      "change": 1.61
     },
     {
       "symbol": "MERO",
       "name": "Meromicrofinance Laghubitta Bittiya Sanstha Ltd.",
-      "ltp": 572.0,
-      "change": 0.35
+      "ltp": 570.0,
+      "change": -0.35
     },
     {
       "symbol": "MFIL",
       "name": "Manjushree Finance Ltd.",
       "ltp": 675.0,
-      "change": 0.3
+      "change": 0.0
+    },
+    {
+      "symbol": "MFLD85",
+      "name": "9.5% Manjushree Finance Limited Debenture 2085",
+      "ltp": 1150.0,
+      "change": 0.88
     },
     {
       "symbol": "MHCL",
       "name": "Molung Hydropower Company Limited",
-      "ltp": 276.5,
-      "change": -0.36
+      "ltp": 275.0,
+      "change": -0.54
     },
     {
       "symbol": "MHL",
       "name": "Mandakini Hydropower Limited",
-      "ltp": 527.0,
-      "change": 1.86
+      "ltp": 522.0,
+      "change": -0.95
     },
     {
       "symbol": "MHNL",
       "name": "Mountain Hydro Nepal Limited",
-      "ltp": 278.2,
-      "change": 1.05
+      "ltp": 279.5,
+      "change": 0.47
     },
     {
       "symbol": "MKCL",
       "name": "Muktinath Krishi Company Limited",
-      "ltp": 542.1,
-      "change": -3.28
+      "ltp": 538.0,
+      "change": -0.76
     },
     {
       "symbol": "MKHC",
       "name": "Maya Khola Hydropower Company Limited",
-      "ltp": 261.0,
-      "change": -0.76
+      "ltp": 259.0,
+      "change": -0.77
     },
     {
       "symbol": "MKHL",
       "name": "Mai Khola Hydropower Limited",
-      "ltp": 485.0,
-      "change": 0.21
+      "ltp": 492.0,
+      "change": 1.44
     },
     {
       "symbol": "MKJC",
       "name": "Mailung Khola Jal Vidhyut Company  Limited",
-      "ltp": 274.8,
-      "change": 0.73
+      "ltp": 273.1,
+      "change": -0.62
     },
     {
       "symbol": "MLBBL",
       "name": "Mithila Laghubitta Bittiya Sanstha Ltd.",
-      "ltp": 914.0,
-      "change": -1.72
+      "ltp": 925.0,
+      "change": 1.2
     },
     {
       "symbol": "MLBL",
       "name": "Mahalaxmi Bikas Bank Ltd.",
-      "ltp": 367.9,
-      "change": 0.27
+      "ltp": 367.6,
+      "change": -0.08
     },
     {
       "symbol": "MLBS",
       "name": "Manushi Laghubitta Bittiya Sanstha Limited",
-      "ltp": 885.0,
-      "change": -0.6
+      "ltp": 888.0,
+      "change": 0.34
     },
     {
       "symbol": "MLBSL",
       "name": "Mahila Laghubitta Bittiya Sanstha Limited",
-      "ltp": 1020.0,
-      "change": -1.44
+      "ltp": 980.0,
+      "change": -3.92
     },
     {
       "symbol": "MMF1",
       "name": "Mega Mutual Fund-1",
-      "ltp": 9.06,
-      "change": -3.62
+      "ltp": 9.1,
+      "change": 0.44
     },
     {
       "symbol": "MMKJL",
       "name": "Mathillo Mailun Khola Jalvidhyut Limited",
-      "ltp": 394.0,
-      "change": -1.48
+      "ltp": 399.0,
+      "change": 1.27
     },
     {
       "symbol": "MNBBL",
       "name": "Muktinath Bikas Bank Ltd.",
-      "ltp": 334.0,
-      "change": -0.89
+      "ltp": 330.1,
+      "change": -1.17
     },
     {
       "symbol": "MNMF1",
       "name": "Muktinath Mutual Fund 1",
-      "ltp": 9.18,
-      "change": 0.88
+      "ltp": 9.13,
+      "change": -0.54
     },
     {
       "symbol": "MNMF2",
       "name": "MUKTINATH MUTUAL FUND 2",
-      "ltp": 8.99,
-      "change": -2.18
+      "ltp": 9.1,
+      "change": 1.22
     },
     {
       "symbol": "MPFL",
       "name": "Multipurpose Finance Company Limited",
-      "ltp": 559.9,
-      "change": 4.26
+      "ltp": 560.0,
+      "change": 0.02
     },
     {
       "symbol": "MSHL",
       "name": "Mid-Solu Hydropower Limited",
-      "ltp": 546.8,
-      "change": 0.33
+      "ltp": 548.9,
+      "change": 0.38
     },
     {
       "symbol": "MSLB",
       "name": "Mahuli Laghubitta Bittiya Sanstha Ltd.",
-      "ltp": 1150.0,
-      "change": 1.77
+      "ltp": 1165.2,
+      "change": 1.32
     },
     {
       "symbol": "NABBC",
       "name": "Narayani Development Bank Limited",
-      "ltp": 595.0,
-      "change": -2.43
+      "ltp": 593.5,
+      "change": -0.25
     },
     {
       "symbol": "NABIL",
       "name": "Nabil Bank Limited",
-      "ltp": 552.5,
-      "change": 0.27
+      "ltp": 555.3,
+      "change": 0.51
     },
     {
       "symbol": "NABILD2089",
       "name": "7% Nabil Debenture 2089",
-      "ltp": 1106.1,
-      "change": -1.24
-    },
-    {
-      "symbol": "NABILD87",
-      "name": "9% Nabil Debenture 2087",
-      "ltp": 1170.0,
-      "change": 0.43
+      "ltp": 1120.1,
+      "change": 1.27
     },
     {
       "symbol": "NADEP",
       "name": "Nadep Laghubitta Bittiya Sanstha Ltd.",
       "ltp": 605.0,
-      "change": -1.63
+      "change": 0.0
     },
     {
       "symbol": "NBF2",
       "name": "NABIL BALANCED FUND-2",
-      "ltp": 9.1,
-      "change": 0.0
+      "ltp": 9.06,
+      "change": -0.44
     },
     {
       "symbol": "NBF3",
       "name": "Nabil Balanced Fund-3",
-      "ltp": 9.2,
-      "change": 1.43
+      "ltp": 9.06,
+      "change": -1.52
     },
     {
       "symbol": "NBL",
       "name": "Nepal Bank Limited",
-      "ltp": 314.5,
+      "ltp": 315.0,
       "change": 0.16
-    },
-    {
-      "symbol": "NBLD85",
-      "name": "8% Nabil Debenture 2085",
-      "ltp": 1099.0,
-      "change": 4.16
-    },
-    {
-      "symbol": "NBLD87",
-      "name": "8.5% Nepal Bank Debenture 2087",
-      "ltp": 1112.3,
-      "change": -2.0
     },
     {
       "symbol": "NESDO",
       "name": "NESDO Sambridha Laghubitta Bittiye Sanstha Limited",
       "ltp": 1220.0,
-      "change": -0.41
+      "change": 0.0
     },
     {
       "symbol": "NFS",
       "name": "Nepal Finance Ltd.",
-      "ltp": 499.1,
-      "change": 7.33
+      "ltp": 510.2,
+      "change": 2.22
     },
     {
       "symbol": "NGPL",
       "name": "Ngadi Group Power Ltd.",
-      "ltp": 389.0,
-      "change": 0.0
+      "ltp": 388.5,
+      "change": -0.13
     },
     {
       "symbol": "NHDL",
       "name": "Nepal Hydro Developers Ltd.",
       "ltp": 655.0,
-      "change": 0.8
+      "change": 0.0
     },
     {
       "symbol": "NHPC",
       "name": "National Hydro Power Company Limited",
-      "ltp": 248.0,
-      "change": -0.4
+      "ltp": 249.0,
+      "change": 0.4
+    },
+    {
+      "symbol": "NIBD84",
+      "name": "8.5% Nepal Investment Bank Debenture 2084",
+      "ltp": 1051.1,
+      "change": -0.38
     },
     {
       "symbol": "NIBLGF",
       "name": "NIBL Growth Fund",
       "ltp": 9.11,
-      "change": 0.66
+      "change": 0.0
     },
     {
       "symbol": "NIBLSTF",
       "name": "NIBL Stable Fund",
-      "ltp": 8.69,
-      "change": 2.96
+      "ltp": 8.79,
+      "change": 1.15
     },
     {
       "symbol": "NIBSF2",
       "name": "NIBL Samriddhi Fund 2",
-      "ltp": 8.94,
-      "change": -0.11
+      "ltp": 8.95,
+      "change": 0.11
     },
     {
       "symbol": "NICA",
       "name": "NIC Asia Bank Ltd.",
-      "ltp": 246.0,
-      "change": -0.4
-    },
-    {
-      "symbol": "NICAD2091",
-      "name": "7% NIC Asia Debenture 2091",
-      "ltp": 1130.0,
-      "change": 0.0
-    },
-    {
-      "symbol": "NICAD85/86",
-      "name": "NIC Asia Debenture 2085/86",
-      "ltp": 1142.2,
-      "change": 2.99
+      "ltp": 249.0,
+      "change": 1.22
     },
     {
       "symbol": "NICBF",
       "name": "NIC Asia Balanced Fund",
-      "ltp": 9.16,
-      "change": -0.22
+      "ltp": 9.13,
+      "change": -0.33
+    },
+    {
+      "symbol": "NICD88",
+      "name": "8.5% NIC Asia Rinpatra 2088",
+      "ltp": 1157.0,
+      "change": 0.87
     },
     {
       "symbol": "NICEF",
@@ -1183,1022 +1165,1016 @@
     {
       "symbol": "NICFC",
       "name": "NIC ASIA Flexi CAP Fund",
-      "ltp": 9.02,
-      "change": -1.96
+      "ltp": 9.1,
+      "change": 0.89
     },
     {
       "symbol": "NICGF2",
       "name": "NIC Asia Growth Fund-2",
-      "ltp": 9.02,
-      "change": 0.22
+      "ltp": 8.93,
+      "change": -1.0
     },
     {
       "symbol": "NICL",
       "name": "Nepal Insurance Co. Ltd.",
-      "ltp": 413.0,
-      "change": -0.48
+      "ltp": 415.7,
+      "change": 0.65
     },
     {
       "symbol": "NICLBSL",
       "name": "NIC Asia Laghubitta Biitiya Sanstha Limited",
-      "ltp": 487.0,
-      "change": -0.63
+      "ltp": 488.0,
+      "change": 0.21
     },
     {
       "symbol": "NICSF",
       "name": "NIC Asia Select - 30 (Index Fund",
-      "ltp": 8.66,
-      "change": -1.59
+      "ltp": 8.7,
+      "change": 0.46
     },
     {
       "symbol": "NIFRA",
       "name": "Nepal Infrastructure Bank Limited",
-      "ltp": 242.0,
-      "change": 0.71
+      "ltp": 240.1,
+      "change": -0.79
     },
     {
       "symbol": "NIFRAGED",
       "name": "Nifra Green Energy Debenture 6% - 2088/89",
-      "ltp": 1080.0,
-      "change": -0.55
-    },
-    {
-      "symbol": "NIFRAUR85/86",
-      "name": "Nifra Urja 7% -2085/86",
-      "ltp": 1056.0,
-      "change": 0.57
+      "ltp": 1081.0,
+      "change": 0.09
     },
     {
       "symbol": "NIL",
       "name": "Neco Insurance Co. Ltd.",
-      "ltp": 529.8,
-      "change": 0.53
+      "ltp": 528.0,
+      "change": -0.34
     },
     {
       "symbol": "NIMB",
       "name": "Nepal Investment Mega Bank Limited",
-      "ltp": 210.8,
-      "change": 0.24
+      "ltp": 213.1,
+      "change": 1.09
     },
     {
       "symbol": "NIMBD90",
       "name": "10% NIMB Debenture 2090",
-      "ltp": 1368.0,
-      "change": -5.66
+      "ltp": 1320.0,
+      "change": -3.51
     },
     {
       "symbol": "NIMBPO",
       "name": "Nepal Investment Mega Bank Ltd. Promoter Share",
-      "ltp": 160.1,
-      "change": 2.96
+      "ltp": 161.0,
+      "change": 0.56
     },
     {
       "symbol": "NLG",
       "name": "NLG Insurance Company Ltd.",
-      "ltp": 484.7,
-      "change": -0.47
+      "ltp": 485.9,
+      "change": 0.25
     },
     {
       "symbol": "NLIC",
       "name": "Nepal Life Insurance Co. Ltd.",
-      "ltp": 715.5,
-      "change": -0.13
+      "ltp": 717.8,
+      "change": 0.32
     },
     {
       "symbol": "NLICL",
       "name": "National Life Insurance Co. Ltd.",
-      "ltp": 561.9,
-      "change": 0.61
+      "ltp": 560.0,
+      "change": -0.34
     },
     {
       "symbol": "NMB",
       "name": "NMB Bank Limited",
-      "ltp": 280.5,
-      "change": 0.18
+      "ltp": 281.3,
+      "change": 0.29
     },
     {
-      "symbol": "NMBD87/88",
-      "name": "8.50% NMB Rinpatra 2087/88",
-      "ltp": 1120.0,
-      "change": 0.0
-    },
-    {
-      "symbol": "NMBD89/90",
-      "name": "NMB Debenture 10.75%-2089/2090",
-      "ltp": 1380.0,
-      "change": -2.82
+      "symbol": "NMBD2085",
+      "name": "10% NMB DEBENTURE 2085",
+      "ltp": 1150.0,
+      "change": 1.87
     },
     {
       "symbol": "NMBHF2",
       "name": "NMB Hybrid Fund L-II",
-      "ltp": 9.43,
-      "change": 1.4
+      "ltp": 9.19,
+      "change": -2.55
     },
     {
       "symbol": "NMBMF",
       "name": "NMB Laghubitta Bittiya Sanstha Ltd.",
-      "ltp": 597.0,
-      "change": 0.35
+      "ltp": 586.0,
+      "change": -1.84
     },
     {
       "symbol": "NMFBS",
       "name": "National Laghubitta Bittiya Sanstha Limited",
-      "ltp": 1169.0,
-      "change": -1.52
+      "ltp": 1175.0,
+      "change": 0.51
     },
     {
       "symbol": "NMIC",
       "name": "Nepal Micro Insurance Co. Ltd.",
-      "ltp": 655.9,
-      "change": 0.6
+      "ltp": 665.5,
+      "change": 1.46
     },
     {
       "symbol": "NMLBBL",
       "name": "Nerude Mirmire Laghubitta Bittiya Sanstha Limited",
-      "ltp": 469.0,
-      "change": 0.0
+      "ltp": 465.0,
+      "change": -0.85
     },
     {
       "symbol": "NRIC",
       "name": "Nepal Re-Insurance Company Limited",
-      "ltp": 818.8,
-      "change": -0.02
+      "ltp": 810.0,
+      "change": -1.07
     },
     {
       "symbol": "NRM",
       "name": "Nepal Republic Media Limited",
-      "ltp": 280.0,
-      "change": -0.18
+      "ltp": 281.2,
+      "change": 0.43
     },
     {
       "symbol": "NRN",
       "name": "NRN Infrastructure and Development Limited",
       "ltp": 1351.1,
-      "change": -0.73
+      "change": 0.0
     },
     {
       "symbol": "NSIF2",
       "name": "NMB Sulav Investment Fund - 2",
-      "ltp": 10.5,
-      "change": 3.75
+      "ltp": 10.2,
+      "change": -2.86
     },
     {
       "symbol": "NSY",
       "name": "Nepal Life Samriddhi Lagani Yojana",
-      "ltp": 9.04,
-      "change": -2.69
+      "ltp": 9.11,
+      "change": 0.77
     },
     {
       "symbol": "NTC",
       "name": "Nepal Doorsanchar Comapany Limited",
-      "ltp": 929.0,
-      "change": -0.02
+      "ltp": 935.0,
+      "change": 0.65
     },
     {
       "symbol": "NUBL",
       "name": "Nirdhan Utthan Laghubitta Bittiya Sanstha Limited",
-      "ltp": 603.1,
-      "change": -0.15
+      "ltp": 604.0,
+      "change": 0.15
     },
     {
       "symbol": "NWCL",
       "name": "Nepal Warehousing Company Limited",
-      "ltp": 387.9,
-      "change": -1.42
+      "ltp": 376.3,
+      "change": -2.99
     },
     {
       "symbol": "NYADI",
       "name": "Nyadi Hydropower Limited",
-      "ltp": 314.9,
-      "change": 1.45
+      "ltp": 317.0,
+      "change": 0.67
     },
     {
       "symbol": "OHL",
       "name": "Oriental Hotels Limited",
-      "ltp": 638.9,
-      "change": 0.61
+      "ltp": 639.0,
+      "change": 0.02
     },
     {
       "symbol": "OMPL",
       "name": "Om Megashree Pharmaceuticals Limited",
-      "ltp": 616.9,
-      "change": -1.12
+      "ltp": 617.3,
+      "change": 0.06
     },
     {
-      "symbol": "PBD85",
-      "name": "8.75% Prime Commercial Bank Debenture 2085",
-      "ltp": 1110.0,
-      "change": 2.3
+      "symbol": "PBD88",
+      "name": "10% Prime Debenture 2088",
+      "ltp": 1298.0,
+      "change": 3.43
     },
     {
       "symbol": "PBD93",
       "name": "6.25% Prime Bank Debenture 2093",
-      "ltp": 1114.1,
-      "change": 0.27
+      "ltp": 1128.0,
+      "change": 1.25
+    },
+    {
+      "symbol": "PBLD84",
+      "name": "10% Prabhu Bank Debenture 2084",
+      "ltp": 1060.0,
+      "change": 0.0
     },
     {
       "symbol": "PCBL",
       "name": "Prime Commercial Bank Ltd.",
-      "ltp": 286.9,
-      "change": 1.02
+      "ltp": 283.0,
+      "change": -1.36
     },
     {
       "symbol": "PCIL",
       "name": "Palpa Cement Industries Limited",
-      "ltp": 504.0,
-      "change": -0.3
+      "ltp": 508.0,
+      "change": 0.79
     },
     {
       "symbol": "PFL",
       "name": "Pokhara Finance Ltd.",
-      "ltp": 303.0,
-      "change": 4.48
+      "ltp": 300.0,
+      "change": -0.99
     },
     {
       "symbol": "PHCL",
       "name": "Peoples Hydropower Company Limited",
-      "ltp": 381.9,
-      "change": -0.42
+      "ltp": 380.7,
+      "change": -0.31
     },
     {
       "symbol": "PMHPL",
       "name": "Panchakanya Mai Hydropower Ltd",
-      "ltp": 304.8,
-      "change": 0.59
+      "ltp": 301.0,
+      "change": -1.25
     },
     {
       "symbol": "PMLI",
       "name": "Prabhu Mahalaxmi Life Insurance Limited",
-      "ltp": 359.0,
-      "change": 0.84
+      "ltp": 363.6,
+      "change": 1.28
     },
     {
       "symbol": "PPCL",
       "name": "Panchthar Power Company Limited",
-      "ltp": 346.0,
-      "change": -0.86
+      "ltp": 347.0,
+      "change": 0.29
     },
     {
       "symbol": "PPL",
       "name": "PPL",
-      "ltp": 311.2,
-      "change": -0.89
+      "ltp": 314.0,
+      "change": 0.9
     },
     {
       "symbol": "PRIN",
       "name": "Prabhu Insurance Ltd.",
-      "ltp": 599.9,
-      "change": 0.49
+      "ltp": 608.0,
+      "change": 1.35
     },
     {
       "symbol": "PROFL",
       "name": "Progressive Finance Limited",
-      "ltp": 356.8,
-      "change": 2.53
+      "ltp": 358.5,
+      "change": 0.48
     },
     {
       "symbol": "PRSF",
       "name": "Prabhu Smart Fund",
       "ltp": 12.88,
-      "change": 0.23
+      "change": 0.0
     },
     {
       "symbol": "PRVU",
       "name": "Prabhu Bank Limited",
-      "ltp": 188.0,
-      "change": -0.27
+      "ltp": 189.0,
+      "change": 0.53
     },
     {
       "symbol": "PSF",
       "name": "Prabhu Select Fund",
-      "ltp": 11.7,
-      "change": 0.26
+      "ltp": 11.71,
+      "change": 0.09
     },
     {
       "symbol": "PURE",
       "name": "Pure Energy Ltd.",
-      "ltp": 680.0,
-      "change": 0.0
+      "ltp": 675.0,
+      "change": -0.74
     },
     {
       "symbol": "RADHI",
       "name": "Radhi Bidyut Company Ltd",
-      "ltp": 667.0,
-      "change": 1.21
+      "ltp": 657.1,
+      "change": -1.48
     },
     {
       "symbol": "RAWA",
       "name": "Rawa Energy Development Limited",
-      "ltp": 413.9,
-      "change": 0.22
+      "ltp": 415.3,
+      "change": 0.34
     },
     {
       "symbol": "RBBD2088",
       "name": "7% RBBL Debenture 2088",
-      "ltp": 1118.0,
-      "change": 0.61
+      "ltp": 1150.0,
+      "change": 2.86
     },
     {
       "symbol": "RBBD89",
       "name": "6% RBBL Debenture 2089",
-      "ltp": 1115.0,
+      "ltp": 1120.0,
       "change": 0.45
     },
     {
       "symbol": "RBBF40",
       "name": "RBB FOCUS 40",
-      "ltp": 9.23,
-      "change": -1.81
+      "ltp": 9.1,
+      "change": -1.41
     },
     {
       "symbol": "RBCL",
       "name": "Rastriya Beema Company Limited",
-      "ltp": 15300.0,
-      "change": 8.59
+      "ltp": 14900.0,
+      "change": -2.61
     },
     {
       "symbol": "RBCLPO",
       "name": "Rastriya Beema Company Limited Promoter Share",
-      "ltp": 12508.0,
-      "change": 14.74
+      "ltp": 12125.0,
+      "change": -3.06
     },
     {
       "symbol": "RFPL",
       "name": "River Falls Power Limited",
-      "ltp": 381.0,
-      "change": 0.0
+      "ltp": 387.9,
+      "change": 1.81
     },
     {
       "symbol": "RHGCL",
       "name": "Rapti Hydro and General Construction Limited",
-      "ltp": 250.0,
-      "change": -0.68
+      "ltp": 247.1,
+      "change": -1.16
     },
     {
       "symbol": "RHPL",
       "name": "RASUWAGADHI HYDROPOWER COMPANY LIMITED",
-      "ltp": 159.0,
-      "change": -0.62
+      "ltp": 159.3,
+      "change": 0.19
     },
     {
       "symbol": "RIDI",
       "name": "Ridi Power Company Limited",
-      "ltp": 321.0,
-      "change": 0.0
+      "ltp": 320.9,
+      "change": -0.03
     },
     {
       "symbol": "RLEL",
       "name": "Ridge Line Energy Limited",
-      "ltp": 578.0,
-      "change": 1.58
+      "ltp": 589.0,
+      "change": 1.9
     },
     {
       "symbol": "RLFL",
       "name": "Reliance Finance Ltd.",
-      "ltp": 397.8,
-      "change": 3.59
+      "ltp": 399.0,
+      "change": 0.3
     },
     {
       "symbol": "RMF1",
       "name": "RBB Mutual Fund 1",
-      "ltp": 9.2,
-      "change": -1.08
+      "ltp": 9.16,
+      "change": -0.43
     },
     {
       "symbol": "RMF2",
       "name": "RBB Mutual Fund 2",
-      "ltp": 9.44,
-      "change": 0.43
+      "ltp": 9.5,
+      "change": 0.64
     },
     {
       "symbol": "RNLI",
       "name": "Reliable Nepal Life Insurance Limited",
-      "ltp": 441.0,
-      "change": 0.0
+      "ltp": 441.5,
+      "change": 0.11
     },
     {
       "symbol": "RSDC",
       "name": "RSDC Laghubitta Bittiya Sanstha Ltd.",
-      "ltp": 586.0,
-      "change": -1.18
+      "ltp": 585.0,
+      "change": -0.17
     },
     {
       "symbol": "RSML",
       "name": "Reliance Spinning Mills Limited",
-      "ltp": 2764.0,
-      "change": 0.14
+      "ltp": 2755.0,
+      "change": -0.33
     },
     {
       "symbol": "RSY",
       "name": "Reliable Samriddhi Yojana",
-      "ltp": 9.79,
-      "change": 1.87
+      "ltp": 9.75,
+      "change": -0.41
     },
     {
       "symbol": "RSY2",
       "name": "Reliable Samriddhi Yojana-2",
-      "ltp": 9.02,
-      "change": 0.11
+      "ltp": 9.3,
+      "change": 3.1
     },
     {
       "symbol": "RURU",
       "name": "Ru Ru Jalbidhyut Pariyojana Limited",
-      "ltp": 592.0,
-      "change": 0.0
+      "ltp": 597.0,
+      "change": 0.84
     },
     {
       "symbol": "SABBL",
       "name": "Salapa Bikas Bank Limited",
-      "ltp": 744.0,
-      "change": -0.13
+      "ltp": 749.7,
+      "change": 0.77
     },
     {
       "symbol": "SADBL",
       "name": "Shangrila Development Bank Ltd.",
-      "ltp": 375.0,
-      "change": 0.29
+      "ltp": 378.0,
+      "change": 0.8
     },
     {
       "symbol": "SAEF2",
       "name": "Sanima Equity Fund-2",
-      "ltp": 9.45,
-      "change": 1.07
+      "ltp": 9.16,
+      "change": -3.07
     },
     {
       "symbol": "SAGAR",
       "name": "Sagar Distillery Limited",
-      "ltp": 1440.0,
-      "change": 0.14
+      "ltp": 1442.5,
+      "change": 0.17
     },
     {
       "symbol": "SAGF",
       "name": "Sanima Growth Fund",
-      "ltp": 9.22,
-      "change": -2.54
+      "ltp": 9.25,
+      "change": 0.33
     },
     {
       "symbol": "SAHAS",
       "name": "Sahas Urja Limited",
-      "ltp": 749.6,
-      "change": -0.19
+      "ltp": 749.9,
+      "change": 0.04
     },
     {
       "symbol": "SAIL",
       "name": "Shreenagar Agritech Industries Limited",
-      "ltp": 818.1,
-      "change": -0.92
+      "ltp": 829.0,
+      "change": 1.33
     },
     {
       "symbol": "SALICO",
       "name": "Sagarmatha Lumbini Insurance Co. Limited",
-      "ltp": 484.8,
-      "change": 1.0
-    },
-    {
-      "symbol": "SAND2085",
-      "name": "10% Sanima Bank Limited Debenture",
-      "ltp": 1133.0,
-      "change": 3.0
+      "ltp": 482.1,
+      "change": -0.56
     },
     {
       "symbol": "SANIMA",
       "name": "Sanima Bank Limited",
-      "ltp": 405.0,
-      "change": -0.25
+      "ltp": 406.0,
+      "change": 0.25
     },
     {
       "symbol": "SANVI",
       "name": "Sanvi Energy Limited",
-      "ltp": 471.0,
-      "change": -1.92
+      "ltp": 482.0,
+      "change": 2.34
     },
     {
       "symbol": "SAPDBL",
       "name": "Saptakoshi Development Bank Ltd",
-      "ltp": 545.0,
-      "change": 0.13
+      "ltp": 550.0,
+      "change": 0.92
     },
     {
       "symbol": "SAPIL",
       "name": "Sarvottam Paints Industries Limited",
-      "ltp": 977.4,
-      "change": 14.99
+      "ltp": 920.0,
+      "change": -5.87
     },
     {
       "symbol": "SARBTM",
       "name": "Sarbottam Cement Limited",
-      "ltp": 678.0,
-      "change": -3.56
+      "ltp": 680.0,
+      "change": 0.29
     },
     {
       "symbol": "SBCF",
       "name": "Sunrise Bluechip Fund",
-      "ltp": 9.07,
-      "change": -1.41
+      "ltp": 9.02,
+      "change": -0.55
     },
     {
-      "symbol": "SBD89",
-      "name": "10.25% Sanima Debenture 2089",
-      "ltp": 1245.0,
-      "change": -0.8
+      "symbol": "SBD87",
+      "name": "8.5% Sanima Debenture 2087",
+      "ltp": 1150.0,
+      "change": 0.0
     },
     {
       "symbol": "SBI",
       "name": "Nepal SBI Bank Limited",
-      "ltp": 428.0,
-      "change": 0.05
+      "ltp": 427.0,
+      "change": -0.23
     },
     {
       "symbol": "SBIBD86",
       "name": "10% Nepal SBI Bank Debenture 2086",
-      "ltp": 1135.0,
-      "change": -2.47
+      "ltp": 1165.0,
+      "change": 2.64
     },
     {
       "symbol": "SBID2090",
       "name": "7% Nepal SBI Bank Debenture 2090",
-      "ltp": 1121.0,
-      "change": -0.61
+      "ltp": 1154.6,
+      "change": 3.0
     },
     {
       "symbol": "SBID89",
       "name": "9% Nepal SBI Bank debenture 2089",
-      "ltp": 1205.0,
-      "change": 0.0
+      "ltp": 1200.0,
+      "change": -0.41
     },
     {
       "symbol": "SBL",
       "name": "Siddhartha Bank Limited",
-      "ltp": 439.0,
-      "change": -0.23
+      "ltp": 440.5,
+      "change": 0.34
     },
     {
       "symbol": "SBLD2091",
       "name": "S.B.L Debenture 2091",
-      "ltp": 1141.1,
-      "change": -0.77
-    },
-    {
-      "symbol": "SBLD89",
-      "name": "10.75% SBL Debenture 2089",
-      "ltp": 1358.0,
-      "change": 2.96
+      "ltp": 1169.9,
+      "change": 2.52
     },
     {
       "symbol": "SCB",
       "name": "Standard Chartered Bank Limited",
-      "ltp": 645.0,
-      "change": 0.55
+      "ltp": 641.0,
+      "change": -0.62
+    },
+    {
+      "symbol": "SCBD",
+      "name": "10.30% Standard Chartered Bank Nepal Limited Rinpatra",
+      "ltp": 1090.0,
+      "change": -1.8
     },
     {
       "symbol": "SEF",
       "name": "Siddhartha Equity Fund",
       "ltp": 10.06,
-      "change": -1.37
+      "change": 0.0
     },
     {
       "symbol": "SEF2",
       "name": "Siddhartha Equity Fund 2",
-      "ltp": 9.77,
-      "change": 0.1
-    },
-    {
-      "symbol": "SFEF",
-      "name": "Sunrise Focused Equity Fund",
-      "ltp": 9.12,
-      "change": 0.44
+      "ltp": 10.3,
+      "change": 5.42
     },
     {
       "symbol": "SFMF",
       "name": "Sunrise First Mutual Fund",
-      "ltp": 9.7,
-      "change": -3.96
+      "ltp": 9.51,
+      "change": -1.96
     },
     {
       "symbol": "SGHC",
       "name": "Swet-Ganga Hydropower & Construction Limited",
-      "ltp": 358.0,
-      "change": -0.22
+      "ltp": 354.2,
+      "change": -1.06
     },
     {
       "symbol": "SGHL",
       "name": "Sanigad Hydro Limited",
-      "ltp": 455.0,
-      "change": -0.66
+      "ltp": 458.5,
+      "change": 0.77
     },
     {
       "symbol": "SGIC",
       "name": "Sanima GIC Insurance Limited",
-      "ltp": 375.5,
-      "change": -0.13
+      "ltp": 379.8,
+      "change": 1.15
     },
     {
       "symbol": "SHEL",
       "name": "Singati Hydro Energy Limited",
-      "ltp": 306.1,
-      "change": -0.49
+      "ltp": 306.0,
+      "change": -0.03
     },
     {
       "symbol": "SHINE",
       "name": "Shine Resunga Development Bank Ltd.",
-      "ltp": 407.0,
-      "change": 0.0
+      "ltp": 406.3,
+      "change": -0.17
     },
     {
       "symbol": "SHINED",
       "name": "Shine Resunga Debenture",
       "ltp": 1165.0,
-      "change": 0.26
+      "change": 0.0
     },
     {
       "symbol": "SHIVM",
       "name": "SHIVAM CEMENTS LTD",
-      "ltp": 666.9,
-      "change": 0.59
+      "ltp": 665.0,
+      "change": -0.28
     },
     {
       "symbol": "SHL",
       "name": "Soaltee Hotel Limited",
-      "ltp": 562.7,
-      "change": 0.66
+      "ltp": 565.0,
+      "change": 0.41
     },
     {
       "symbol": "SHLB",
       "name": "Shrijanshil Laghubitta Bittiya Sanstha Limited",
-      "ltp": 1230.0,
-      "change": -0.81
+      "ltp": 1235.0,
+      "change": 0.41
     },
     {
       "symbol": "SHPC",
       "name": "Sanima Mai Hydropower Ltd.",
-      "ltp": 573.7,
-      "change": 0.65
+      "ltp": 571.8,
+      "change": -0.33
     },
     {
       "symbol": "SICL",
       "name": "Shikhar Insurance Co. Ltd.",
-      "ltp": 509.9,
-      "change": -0.02
+      "ltp": 514.1,
+      "change": 0.82
     },
     {
       "symbol": "SIFC",
       "name": "Shree Investment Finance Co. Ltd.",
-      "ltp": 471.0,
-      "change": 1.51
+      "ltp": 469.6,
+      "change": -0.3
+    },
+    {
+      "symbol": "SIGS2",
+      "name": "Siddhartha Investment Growth Scheme - 2",
+      "ltp": 10.1,
+      "change": 2.43
     },
     {
       "symbol": "SIGS3",
       "name": "Siddhartha Investment Growth Scheme 3",
-      "ltp": 10.5,
-      "change": -3.31
+      "ltp": 10.46,
+      "change": -0.38
     },
     {
       "symbol": "SIKLES",
       "name": "Sikles Hydropower Limited",
-      "ltp": 523.4,
-      "change": 1.43
+      "ltp": 516.9,
+      "change": -1.24
     },
     {
       "symbol": "SINDU",
       "name": "Sindhu Bikash Bank Ltd",
-      "ltp": 405.0,
-      "change": -0.49
+      "ltp": 388.0,
+      "change": -4.2
     },
     {
       "symbol": "SIPD",
       "name": "Shikhar Power Development Limited",
-      "ltp": 523.0,
-      "change": -1.3
+      "ltp": 540.0,
+      "change": 3.25
     },
     {
       "symbol": "SJCL",
       "name": "SANJEN JALAVIDHYUT COMPANY LIMITED",
-      "ltp": 241.0,
-      "change": -1.07
+      "ltp": 239.0,
+      "change": -0.83
     },
     {
       "symbol": "SJLIC",
       "name": "SuryaJyoti Life Insurance Company Limited",
-      "ltp": 428.0,
-      "change": -0.12
+      "ltp": 427.0,
+      "change": -0.23
     },
     {
       "symbol": "SKBBL",
       "name": "Sana Kisan Bikas Laghubitta Bittiya sanstha Limited.",
-      "ltp": 745.0,
-      "change": -0.27
+      "ltp": 746.0,
+      "change": 0.13
     },
     {
       "symbol": "SKHEL",
       "name": "Suryakunda Hydro Electric Limited",
-      "ltp": 690.0,
-      "change": 0.01
+      "ltp": 707.9,
+      "change": 2.59
     },
     {
       "symbol": "SKHL",
       "name": "Super Khudi Hydropower Limited",
-      "ltp": 592.7,
-      "change": -0.39
+      "ltp": 599.0,
+      "change": 1.06
     },
     {
       "symbol": "SLBBL",
       "name": "Swarojgar Laghubitta Bittiya Sanstha Ltd.",
-      "ltp": 804.0,
-      "change": 0.0
+      "ltp": 802.0,
+      "change": -0.25
     },
     {
       "symbol": "SLBSL",
       "name": "Samudayik Laghubitta Bittiya Sanstha Limited",
-      "ltp": 756.0,
-      "change": -0.53
+      "ltp": 740.0,
+      "change": -2.12
     },
     {
       "symbol": "SLCF",
       "name": "Sanima Large Cap Fund",
-      "ltp": 9.22,
-      "change": 0.11
+      "ltp": 9.25,
+      "change": 0.33
     },
     {
       "symbol": "SMATA",
       "name": "Samata Gharelu Laghubitta Bittiya Sanstha Limited",
-      "ltp": 585.0,
-      "change": -1.15
+      "ltp": 584.0,
+      "change": -0.17
     },
     {
       "symbol": "SMB",
       "name": "Support Laghubitta Bittiya Sanstha Limited",
-      "ltp": 1736.0,
-      "change": -0.52
+      "ltp": 1752.9,
+      "change": 0.97
     },
     {
       "symbol": "SMFBS",
       "name": "Swabhimaan Laghubitta Bittiya Sanstha Ltd",
-      "ltp": 1344.0,
-      "change": 2.44
+      "ltp": 1340.0,
+      "change": -0.3
     },
     {
       "symbol": "SMH",
       "name": "Super Mai Hydropower Limited",
-      "ltp": 582.0,
-      "change": 0.87
+      "ltp": 582.2,
+      "change": 0.03
     },
     {
       "symbol": "SMHL",
       "name": "Super Madi Hydropower Limited",
-      "ltp": 488.2,
-      "change": -1.37
+      "ltp": 487.8,
+      "change": -0.08
     },
     {
       "symbol": "SMJC",
       "name": "Sagarmatha Jalabidhyut Company Limited",
-      "ltp": 423.0,
-      "change": 0.26
+      "ltp": 425.0,
+      "change": 0.47
     },
     {
       "symbol": "SMPDA",
       "name": "Sampada Laghubitta Bittiya Sanstha Limited",
-      "ltp": 685.0,
-      "change": 1.93
+      "ltp": 682.1,
+      "change": -0.42
     },
     {
       "symbol": "SNLI",
       "name": "Sun Nepal Life Insurance Company Limited",
-      "ltp": 411.0,
-      "change": 0.0
+      "ltp": 415.5,
+      "change": 1.09
     },
     {
       "symbol": "SNORL",
       "name": "Snow Rivers Limited",
-      "ltp": 686.0,
-      "change": 1.03
+      "ltp": 727.0,
+      "change": 5.98
     },
     {
       "symbol": "SOHL",
       "name": "Solu Hydropower Limited",
-      "ltp": 619.2,
-      "change": -0.45
+      "ltp": 618.0,
+      "change": -0.19
     },
     {
       "symbol": "SONA",
       "name": "Sonapur Minerals and Oil Limited",
-      "ltp": 418.1,
-      "change": -1.14
+      "ltp": 422.0,
+      "change": 0.93
     },
     {
       "symbol": "SOPL",
       "name": "Sopan Pharmaceuticals Limited",
-      "ltp": 501.0,
-      "change": -0.79
+      "ltp": 510.3,
+      "change": 1.86
     },
     {
       "symbol": "SPC",
       "name": "Samling Power Company Limited",
-      "ltp": 423.8,
-      "change": 0.67
+      "ltp": 431.2,
+      "change": 1.75
     },
     {
       "symbol": "SPDL",
       "name": "Synergy Power Development Ltd.",
-      "ltp": 346.4,
-      "change": 0.26
+      "ltp": 347.0,
+      "change": 0.17
     },
     {
       "symbol": "SPHL",
       "name": "Sayapatri Hydropower Limited",
-      "ltp": 433.3,
-      "change": -3.17
+      "ltp": 430.0,
+      "change": -0.76
     },
     {
       "symbol": "SPIL",
       "name": "Siddhartha Premier Insurance Limited",
-      "ltp": 579.0,
-      "change": -1.01
+      "ltp": 572.1,
+      "change": -1.19
     },
     {
       "symbol": "SPL",
       "name": "Shuvam Power Company Limited",
-      "ltp": 518.0,
-      "change": -0.19
+      "ltp": 519.0,
+      "change": 0.19
     },
     {
       "symbol": "SRLI",
       "name": "Sanima Reliance Life Insurance Limited",
-      "ltp": 368.3,
-      "change": 0.05
+      "ltp": 370.5,
+      "change": 0.6
     },
     {
       "symbol": "SSHL",
       "name": "Shiva Shree Hydropower Limited",
       "ltp": 199.0,
-      "change": 1.02
+      "change": 0.0
     },
     {
       "symbol": "STC",
       "name": "Salt Trading Corporation",
-      "ltp": 5827.0,
-      "change": -0.38
+      "ltp": 5819.0,
+      "change": -0.14
     },
     {
       "symbol": "SWASTIK",
       "name": "Swastik Laghubitta Bittiya Sanstha Limited",
-      "ltp": 1370.0,
-      "change": -1.23
+      "ltp": 1355.0,
+      "change": -1.09
     },
     {
       "symbol": "SWBBL",
       "name": "Swabalamban Laghubitta Bittiya Sanstha Limited",
-      "ltp": 686.9,
-      "change": -0.74
+      "ltp": 687.0,
+      "change": 0.01
     },
     {
       "symbol": "SWMF",
       "name": "Suryodaya Womi Laghubitta Bittiya Sanstha Limited",
-      "ltp": 600.0,
-      "change": -0.5
+      "ltp": 602.0,
+      "change": 0.33
     },
     {
       "symbol": "SYPNL",
       "name": "SY Panel Nepal Limited",
-      "ltp": 1087.0,
-      "change": -2.42
+      "ltp": 1058.0,
+      "change": -2.67
     },
     {
       "symbol": "TAMOR",
       "name": "Sanima Middle Tamor Hydropower Limited",
-      "ltp": 589.2,
-      "change": 0.43
+      "ltp": 593.0,
+      "change": 0.64
     },
     {
       "symbol": "TPC",
       "name": "Terhathum Power Company Limited",
-      "ltp": 373.4,
-      "change": 0.11
+      "ltp": 372.5,
+      "change": -0.24
     },
     {
       "symbol": "TPKHL",
       "name": "Taksar Pikhuwa Khola Hydropower Limited",
-      "ltp": 399.0,
-      "change": 0.5
+      "ltp": 402.5,
+      "change": 0.88
     },
     {
       "symbol": "TRH",
       "name": "Taragaon Regency Hotel Limited",
-      "ltp": 858.0,
-      "change": -0.23
+      "ltp": 853.0,
+      "change": -0.58
     },
     {
       "symbol": "TSHL",
       "name": "Three Star Hydropower Limited",
-      "ltp": 325.0,
-      "change": -1.37
+      "ltp": 327.0,
+      "change": 0.62
     },
     {
       "symbol": "TTL",
       "name": "Trade Tower Limited",
-      "ltp": 510.0,
-      "change": 0.2
+      "ltp": 516.0,
+      "change": 1.18
     },
     {
       "symbol": "TVCL",
       "name": "Trishuli Jal Vidhyut Company Limited",
-      "ltp": 255.0,
-      "change": -1.51
+      "ltp": 250.6,
+      "change": -1.73
     },
     {
       "symbol": "UAIL",
       "name": "United Ajod Insurance Limited",
-      "ltp": 357.0,
-      "change": 1.22
+      "ltp": 361.0,
+      "change": 1.12
     },
     {
       "symbol": "UHEWA",
       "name": "Upper Hewakhola Hydropower Company Limited",
-      "ltp": 596.0,
-      "change": 0.35
+      "ltp": 592.0,
+      "change": -0.67
     },
     {
       "symbol": "ULBSL",
       "name": "Upakar Laghubitta Bittiya Sanstha Limited",
-      "ltp": 2520.0,
-      "change": 8.15
+      "ltp": 2646.0,
+      "change": 5.0
     },
     {
       "symbol": "ULHC",
       "name": "Upper Lohore Khola Hydropower Company Limited",
-      "ltp": 313.2,
-      "change": -1.69
+      "ltp": 316.7,
+      "change": 1.12
     },
     {
       "symbol": "UMHL",
       "name": "United Modi Hydropower Ltd.",
-      "ltp": 507.5,
-      "change": -0.26
+      "ltp": 506.0,
+      "change": -0.3
     },
     {
       "symbol": "UMRH",
       "name": "United IDI Mardi RB Hydropower Limited.",
-      "ltp": 475.5,
-      "change": -0.94
+      "ltp": 478.1,
+      "change": 0.55
     },
     {
       "symbol": "UNHPL",
       "name": "Union Hydropower Limited",
-      "ltp": 379.0,
-      "change": 2.99
+      "ltp": 380.0,
+      "change": 0.26
+    },
+    {
+      "symbol": "UNL",
+      "name": "Unilever Nepal Limited",
+      "ltp": 47501.0,
+      "change": -1.04
     },
     {
       "symbol": "UNLB",
       "name": "Unique Nepal Laghubitta Bittiya Sanstha Limited",
-      "ltp": 1164.9,
-      "change": -1.27
+      "ltp": 1158.9,
+      "change": -0.52
     },
     {
       "symbol": "UPCL",
       "name": "UNIVERSAL POWER COMPANY LTD",
-      "ltp": 327.0,
-      "change": -0.24
+      "ltp": 326.9,
+      "change": -0.03
     },
     {
       "symbol": "UPPER",
       "name": "Upper Tamakoshi Hydropower Ltd",
-      "ltp": 187.3,
-      "change": -0.21
+      "ltp": 188.0,
+      "change": 0.37
     },
     {
       "symbol": "USHEC",
       "name": "Upper Solu Hydro Electric Company Limited",
-      "ltp": 540.0,
-      "change": 0.93
+      "ltp": 534.9,
+      "change": -0.94
     },
     {
       "symbol": "USHL",
       "name": "Upper Syange  Hydropower Limited",
-      "ltp": 483.1,
-      "change": -2.8
+      "ltp": 484.4,
+      "change": 0.27
     },
     {
       "symbol": "USLB",
       "name": "Unnati Sahakarya Laghubitta Bittiya Sanstha Limited",
-      "ltp": 855.0,
-      "change": -1.61
+      "ltp": 852.9,
+      "change": -0.25
     },
     {
       "symbol": "VLBS",
       "name": "Vijaya laghubitta Bittiya Sanstha Ltd.",
-      "ltp": 588.1,
-      "change": -0.49
+      "ltp": 588.0,
+      "change": -0.02
     },
     {
       "symbol": "VLUCL",
       "name": "Vision Lumbini Urja Company Limited",
-      "ltp": 305.0,
-      "change": -1.29
+      "ltp": 308.8,
+      "change": 1.25
     },
     {
       "symbol": "YMHL",
       "name": "Yambaling Hydropower Limited",
-      "ltp": 410.0,
-      "change": 0.64
+      "ltp": 414.9,
+      "change": 1.2
     }
   ]
 }
